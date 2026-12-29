@@ -18,12 +18,12 @@ h1{font-size:clamp(33px,8vw,104px);line-height:1.04;padding-top:32px}h1 em{font-
 h2{font-size:clamp(36px,5vw,64px);line-height:1.12;margin-bottom:32px}
 a{color:inherit}:focus-visible{outline:3px solid #d9a427;outline-offset:4px}
 .llama{position:absolute;z-index:-1;fill:var(--fl);right:-6%;top:-8%;height:116%;pointer-events:none;transform-origin:50% 100%;animation:arde 9s ease-in-out infinite alternate}
-@keyframes arde{50%{transform:scale(1.02,1.04) skewX(-1.5deg)}to{transform:scale(1.01,1.02) skewX(1.4deg)}}
+@keyframes arde{50%{transform:translateX(-24px) scale(1.05,1.08) skewX(-4deg)}to{transform:translateX(-48px) scale(1.03,1.02) skewX(3deg)}}
 /* luz ambiental */
-section::before,section::after{content:"";position:absolute;z-index:-1;border-radius:50%;pointer-events:none;animation:deriva 24s ease-in-out infinite alternate}
+section::before,section::after{content:"";position:absolute;z-index:-1;border-radius:50%;pointer-events:none;animation:deriva 14s ease-in-out infinite alternate}
 section::before{width:max(900px,90vw);height:900px;left:-30vw;bottom:-360px;background:radial-gradient(closest-side,var(--l1),transparent)}
-section::after{width:max(900px,90vw);height:1000px;right:-36vw;top:-360px;background:radial-gradient(closest-side,var(--l2),transparent);animation-direction:alternate-reverse;animation-duration:30s}
-@keyframes deriva{from{transform:translate(-40px,24px)}to{transform:translate(80px,-40px) scale(1.12)}}
+section::after{width:max(900px,90vw);height:1000px;right:-36vw;top:-360px;background:radial-gradient(closest-side,var(--l2),transparent);animation-direction:alternate-reverse;animation-duration:18s}
+@keyframes deriva{from{transform:translate(-8vw,24px)}to{transform:translate(28vw,-160px) scale(1.16)}}
 /* vidrio en capas: .v1 placa, .v2 vidrio encima */
 .v1,.v2{border:1px solid var(--vb);border-top-color:var(--vt);border-left-color:var(--vt)}
 .v1{border-radius:32px;padding:15px;background:linear-gradient(135deg,var(--v1),var(--v1b) 55%,var(--v1));box-shadow:0 24px 56px var(--vs),inset 0 1px 0 var(--vt);-webkit-backdrop-filter:blur(20px) saturate(1.25);backdrop-filter:blur(20px) saturate(1.25)}
