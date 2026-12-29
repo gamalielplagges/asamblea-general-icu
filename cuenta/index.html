@@ -22,15 +22,15 @@ html,body{height:100%;background:var(--negro);overflow:hidden}
 .z{position:relative}
 .eb{font-weight:700;font-size:28px;letter-spacing:.24em;text-transform:uppercase;color:var(--ac)}
 h1{font-weight:800;letter-spacing:-.015em;line-height:1.08;color:var(--tx)}
-.pie{position:absolute;left:126px;right:126px;bottom:0;height:164px;border-top:3px solid var(--ln);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:36px;color:var(--su)}
-.pie .logo{height:122px}.negro .logo,.oro .logo{filter:drop-shadow(0 4px 8px rgba(0,0,0,.55))}.negro .pie::before{content:"";position:absolute;left:50%;top:0;width:520px;height:164px;margin-left:-260px;background:radial-gradient(closest-side,#4a4033aa,#4a403300)}.pie>*{position:relative}.pie .lema{font-weight:600;font-size:23px;letter-spacing:.12em;text-transform:uppercase}
+.pie{position:absolute;left:126px;right:126px;bottom:0;height:122px;border-top:3px solid var(--ln);display:grid;grid-template-columns:auto 1fr;align-items:center;gap:36px;color:var(--su)}
+.icu{position:absolute;right:126px;top:62px;height:150px}.negro .icu,.oro .icu{filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}.pie .lema{font-weight:600;font-size:23px;letter-spacing:.12em;text-transform:uppercase}
 .pie .fl{display:flex;gap:16px;justify-self:end}.fl img{width:58px;height:39px;object-fit:cover;display:block;outline:1px solid #0002}
 .mini{font-weight:700;font-size:27px;color:var(--tx);font-variant-numeric:tabular-nums;white-space:nowrap}
 .llama{fill:var(--oro)}
 /* marca */
 .marca{display:flex;align-items:center;gap:30px}.marca svg{height:138px}.marca b{display:block;font-weight:800;font-size:52px;line-height:1.1;letter-spacing:-.01em}.marca b:first-child{color:var(--oro)}
 /* cuenta */
-#cuenta .eb{margin-top:62px}
+#cuenta .eb{margin-top:82px}
 .reloj{display:flex;justify-content:space-between;margin-top:14px;width:1668px}
 .u{text-align:center}.u .n{display:flex;justify-content:center}
 .d{position:relative;width:180px;height:270px;overflow:hidden;font-weight:800;font-size:272px;line-height:270px;letter-spacing:0}
@@ -46,17 +46,17 @@ h1{font-weight:800;letter-spacing:-.015em;line-height:1.08;color:var(--tx)}
 @keyframes sube{0%{transform:translate(0,0);opacity:0}12%{opacity:.75}70%{opacity:.35}to{transform:translate(var(--dx),-1050px);opacity:0}}
 /* aportes */
 #aportes .g{display:grid;grid-template-columns:600px 1fr;gap:78px}
-#aportes h1{font-size:92px;margin:26px 0 30px}#aportes p.t{font-size:32px;line-height:1.45;color:var(--su)}
+#aportes .g>div:last-child{padding-top:148px}#aportes .g>div:first-child{padding-top:60px}#aportes h1{font-size:92px;margin:26px 0 30px}#aportes p.t{font-size:32px;line-height:1.45;color:var(--su)}
 .vs{font-family:Corm,serif;font-style:italic;font-weight:500;font-size:62px;line-height:1.1}
 #aportes .vs{margin:84px 0 16px;white-space:nowrap}
-.c{background:#fff;border:2px solid #e4dfd0;border-radius:26px;padding:30px 42px;margin-bottom:22px}
+.c{background:#fff;border:2px solid #e4dfd0;border-radius:26px;padding:22px 42px;margin-bottom:18px}
 .c .k{font-weight:700;font-size:23px;letter-spacing:.17em;text-transform:uppercase;color:var(--ac);margin-bottom:10px}
 .c .b{font-weight:700;font-size:40px}.c .m{font-size:27px;color:var(--su);margin-top:4px}
 .tr{display:flex;justify-content:space-between;align-items:center}.tr .num{font-weight:800;font-size:66px;line-height:1.15;letter-spacing:.01em}.tr .b{font-size:32px;margin-top:6px}
 .qr{text-align:center;font-weight:600;font-size:23px;color:var(--su)}.qr img{width:262px;height:262px;display:block;margin-bottom:8px}
-.c.w{background:var(--oro);border-color:var(--oro);color:#fff;display:flex;align-items:center;gap:30px;margin:0;padding:22px 42px}.c.w .k{color:var(--negro);margin:0}.c.w .b{font-weight:800;font-size:48px}.c.w svg{width:70px;fill:var(--negro)}
+.c.w{background:var(--oro);border-color:var(--oro);color:#fff;display:flex;align-items:center;gap:30px;margin:0;padding:16px 42px}.c.w .k{color:var(--negro);margin:0}.c.w .b{font-weight:800;font-size:48px}.c.w svg{width:70px;fill:var(--negro)}
 /* cultos */
-#cultos h1{font-size:84px;margin:20px 0 42px}
+#cultos h1{font-size:92px;margin:20px 0 48px}
 .f{display:grid;grid-template-columns:450px 1fr auto;align-items:center;border-top:3px solid var(--ln);height:158px}
 .f .dia{font-weight:700;font-size:32px;color:var(--negro);line-height:1.15}.f .dia b{display:block;font-weight:800;font-size:64px;color:#fff;line-height:1;white-space:nowrap}
 .f .nom{font-weight:700;font-size:46px;line-height:1.12;text-wrap:balance;max-width:760px}.f .h{font-weight:800;font-size:76px}.f .h small{font-weight:700;font-size:32px;color:var(--negro);margin-left:12px}
@@ -119,8 +119,9 @@ const LOGO={claro:'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5
 for(const p of P){ // pie común y duraciones por URL (?aportes=40)
   const v=+q.get(p); if(v>0) SEGUNDOS[p]=v;
   const f=document.createElement('div'); f.className='pie';
-  f.innerHTML=(p==='cuenta'?'<span class="lema">'+A.lema+'<br>'+A.cita+'</span>':'<span class="mini"></span>')+'<img class="logo" alt="" src="'+(p==='aportes'?LOGO.oscuro:LOGO.claro)+'"><span class="fl">'+BAND.map(b=>'<img alt="" src="'+b+'">').join('')+'</span>';
+  f.innerHTML=(p==='cuenta'?'<span class="lema">'+A.lema+' · '+A.cita+'</span>':'<span class="mini"></span>')+'<span class="fl">'+BAND.map(b=>'<img alt="" src="'+b+'">').join('')+'</span>';
   $(p).append(f);
+  const l=new Image();l.className='icu';l.alt='Iglesia Cristiana Unida';l.src=p==='aportes'?LOGO.oscuro:LOGO.claro;$(p).append(l);
 }
 const ajusta=()=>$('stage').style.transform='scale('+Math.min(innerWidth/1920,innerHeight/1080)+')';
 addEventListener('resize',ajusta); ajusta();
