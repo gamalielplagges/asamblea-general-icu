@@ -9,4 +9,6 @@ Sitio público de la Asamblea General de la Iglesia Cristiana Unida. Se reutiliz
 - `img/qr-aportes.svg` y el QR dentro de `cuenta/index.html`: cambiarlos solo si cambia la página de aportes.
 - `img/compartir.jpg`: imagen que aparece al compartir el enlace.
 
+Estilo: vidrio en capas, luz ambiental y cuadrícula de 8 puntos. Si OBS va lento, usar `cuenta/?ligero`, que quita el desenfoque del vidrio.
+
 No poner aquí notas internas: todo es público.

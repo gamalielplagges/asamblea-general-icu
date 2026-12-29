@@ -4,6 +4,7 @@
 const ASAMBLEA = {
   nombre: ['Asamblea General', 'Internacional 2027'], // nombre oficial de esta edición, para la pantalla de OBS
   subtitulo: 'De pastores y hermanos',
+  lugar: 'ICU Michaihue', // va junto a la fecha en el logo
   direccion: 'Manuel Rodríguez #400, San Pedro de la Paz',
   lema: 'Un Señor, una fe, un bautismo',
   cita: 'Efesios 4:5',
