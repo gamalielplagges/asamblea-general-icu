@@ -5,7 +5,7 @@ Sitio público de la Asamblea General de la Iglesia Cristiana Unida. Se reutiliz
 **Para una nueva Asamblea, editar solo `datos.js`:** nombre de la edición, fechas y horarios, dirección, lema y aportes. La web y la cuenta regresiva de OBS leen ese archivo.
 
 - `index.html`: la web.
-- `cuenta/`: cuenta regresiva para la fuente «Navegador» de OBS, 1920 x 1080. Los tiempos se cambian en la dirección: `cuenta/?cuenta=60&aportes=30&cultos=20&portada=15`. Con `cuenta/?pantalla=aportes` queda fija una pantalla.
+- `cuenta/`: cuenta regresiva para la fuente «Navegador» de OBS, 1920 x 1080. Los tiempos se cambian en la dirección: `cuenta/?cuenta=30&aportes=30&cultos=20&portada=10`. Con `cuenta/?pantalla=aportes` queda fija una pantalla.
 - `img/qr-aportes.svg` y el QR dentro de `cuenta/index.html`: cambiarlos solo si cambia la página de aportes.
 - `img/compartir.jpg`: imagen que aparece al compartir el enlace.
 
