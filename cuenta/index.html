@@ -103,13 +103,6 @@ h1{font-weight:800;letter-spacing:-.015em;color:var(--tx)}
 @keyframes cruza{from{transform:translateX(0) rotate(18deg)}to{transform:translateX(3300px) rotate(18deg)}}
 .negro{--ry:#ffce5c1f}.perla{--ry:#ffffffb8}.oro{--ry:#fff2c83d}
 .negro{--l1:#b8860b52;--l2:#d9a42742;--l3:#8a4a1440}.perla{--l1:#f0c96a80;--l2:#d9a42770;--l3:#ffffffd0}.oro{--l1:#ffe09a78;--l2:#fff0c060;--l3:#7a4a0060}
-/* ambiente que cambia de color: dorado, rojo vino, azul noche y vuelta (60 s). Solo cambia la opacidad de cada capa */
-.tono{position:absolute;inset:0;pointer-events:none;will-change:opacity;animation:tono 60s ease-in-out infinite both}
-.tono.t1{--l1:#a8152f78;--l2:#c42f454f;--l3:#70102468;--fl:#b01c362e;--ry:#ff9a9a1a;animation-name:tono1}
-.tono.t2{--l1:#1a4da878;--l2:#3670cf4f;--l3:#12327268;--fl:#2a62bd33;--ry:#a5caff1a;animation-name:tono2}
-@keyframes tono{0%,22%,100%{opacity:1}34%,88%{opacity:0}}
-@keyframes tono1{0%,22%,68%,100%{opacity:0}34%,56%{opacity:1}}
-@keyframes tono2{0%,56%,100%{opacity:0}68%,88%{opacity:1}}
 /* vidrio en capas: .v1 placa grande, .v2 vidrio que va encima */
 .v1,.v2{border-radius:48px;border:2px solid var(--vb);border-top-color:var(--vt);border-left-color:var(--vt)}
 .v1{background:linear-gradient(135deg,var(--v1),var(--v1b) 55%,var(--v1));box-shadow:0 34px 70px var(--vs),inset 0 2px 0 var(--vt);-webkit-backdrop-filter:blur(26px) saturate(1.25);backdrop-filter:blur(26px) saturate(1.25)}
@@ -175,9 +168,6 @@ for(const p of P){ // pie común y duraciones por URL (?aportes=40)
   $(p).append(f);
   document.querySelector('#'+p+' .mk').innerHTML='<svg viewBox="-0.7 0 1531.5 2398.1"><use href="#ll"/></svg><div><b>'+A.nombre[0]+'</b><b>'+A.nombre[1]+'</b><small>'+A.dias.join(' · ')+' '+A.mes+' · '+A.lugar+'</small></div><hr><div class="ig"><img alt="" src="'+(LOGO.claro)+'"><span>Iglesia Cristiana Unida</span><div class="fl">'+BAND.map(b=>'<img alt="" src="'+b+'">').join('')+'</div></div>';
 }
-if(!q.has('dorado'))document.querySelectorAll('.s.negro').forEach(e=>{ // ?dorado deja el fondo siempre dorado
-  const g=document.createElement('div');g.className='tono';g.append(...e.querySelectorAll(':scope>.fondo,:scope>.lz,:scope>.rayo'));
-  const c=[1,2].map(i=>{const x=g.cloneNode(true);x.classList.add('t'+i);return x});e.prepend(g,...c)});
 if(q.has('ligero'))$('stage').classList.add('ligero'); // sin desenfoque, para computadores lentos
 const ajusta=()=>$('stage').style.transform='scale('+Math.min(innerWidth/1920,innerHeight/1080)+')';
 addEventListener('resize',ajusta); ajusta();
