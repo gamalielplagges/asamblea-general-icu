@@ -11,7 +11,7 @@ const ASAMBLEA = {
   minutosEnVivo: 120, // tiempo que dice «¡Estamos en vivo!» desde que empieza cada culto
   programa: [ // envivo: true = es culto con transmisión y entra en la cuenta regresiva
     { inicio: '2027-01-14T20:00:00-03:00', titulo: 'Culto de apertura y Santa Cena', envivo: true },
-    { inicio: '2027-01-15T10:00:00-03:00', titulo: 'Sesión de la Asamblea General', detalle: 'Informes, acuerdos e Instrucción Bíblica' },
+    { inicio: '2027-01-15T09:30:00-03:00', titulo: 'Sesión de la Asamblea General', detalle: 'Informes, acuerdos e Instrucción Bíblica' },
     { inicio: '2027-01-15T19:30:00-03:00', titulo: 'Culto de Mujeres de Fe', envivo: true },
     { inicio: '2027-01-16T19:30:00-03:00', titulo: 'Culto de Clausura y Ordenación ministerial', envivo: true },
   ],
