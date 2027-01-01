@@ -21,6 +21,14 @@ const ASAMBLEA = {
     titular: 'Pr. Andrés Isaí Plagges Azócar', rut: 'RUT 12.831.660-4', titularCargo: 'Pastor de la iglesia anfitriona',
   },
   whatsapp: '+56 9 5647 0732',
+  graficas: [ // archivos de img/graficas (1080 x 1350) y su descripción; con la lista vacía la sección no aparece
+    ['apertura-santa-cena.jpg', 'Culto de Apertura y Santa Cena, jueves 14 de enero, 19:30 h'],
+    ['mujeres-de-fe.jpg', 'Culto de Mujeres de Fe, viernes 15 de enero, 19:30 h'],
+    ['clausura-ordenacion.jpg', 'Culto de Clausura y Ordenación Ministerial, sábado 16 de enero, 18:30 h'],
+    ['bienvenidos-delegaciones.jpg', 'Bienvenidos, delegaciones de Argentina, Brasil y Chile'],
+    ['san-pedro-de-la-paz.jpg', 'Nos vemos en San Pedro de la Paz, Manuel Rodríguez #400'],
+    ['gracias-hermanos.jpg', 'Gracias, hermanos, por su servicio'],
+  ],
 };
 // ===== De aquí hacia abajo no hace falta tocar nada =====
 {
